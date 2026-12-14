@@ -41,6 +41,7 @@
 | **Connect Attend** | Npay 커넥트 실기기 LineageOS 전환 + 얼굴·비접촉 카드 출퇴근 키오스크 & 관리자 웹 | `Flutter` `Kotlin` `Fastify` `React` `SQLite` `Docker` | [Repo](https://github.com/Chunwol/connect-attend) · [Detail](https://chunwol.github.io/projects/connect-attend/) |
 | **경진대회 운영 플랫폼** | 대학 경진대회 개설·팀 신청·전자서명·예선/본선 심사·수상작 전시 통합 운영 웹 | `Next.js` `TypeScript` `PostgreSQL` `Playwright` `Vitest` | [Detail](https://chunwol.github.io/projects/competition-ops/) |
 | **Gen5W KR** | 현대·기아·제네시스 Gen5W 내비게이션 무선 CarPlay·Android Auto 및 순정 HUD 길안내 | `Java` `C` `ARM Assembly` `Android` `Shell` | [Repo](https://github.com/Chunwol/gen5w-kr) · [Detail](https://chunwol.github.io/projects/gen5w-kr/) |
+| **동양미래대 학사 안내 챗봇** | 학교 자료 4,592건 매일 수집·하이브리드 RAG 검색·출처 검증 챗봇 (지속 개발 중) | `Python` `FastAPI` `Qdrant` `BGE-M3` `Ollama` `React` | [Detail](https://chunwol.github.io/projects/dmu-chatbot/) |
 
 ---
 
@@ -49,7 +50,6 @@
 | Project | Highlight & Description | Stack | Links |
 | :--- | :--- | :--- | :---: |
 | **일정모아 (ScheduleHub)** | 🏆 **2026 스마트앱 경진대회 최우수상** · 포스터·PDF·DOCX·HWPX 날짜 자동 인식 일정 앱 | `Kotlin` `Room` `ML Kit` `PaddleOCR` `Gemma` | [Repo](https://github.com/Chunwol/ScheduleHub) · [Detail](https://chunwol.github.io/projects/iljeong-moa/) |
-| **동양미래대 학사 안내 챗봇** | 학교 자료 4,592건 매일 수집·하이브리드 RAG 검색·출처 검증 챗봇 (NAS 운영) | `Python` `FastAPI` `Qdrant` `BGE-M3` `Ollama` `React` | [Detail](https://chunwol.github.io/projects/dmu-chatbot/) |
 | **EXPO AI (ECOMATE)** | 🏆 **2026 동양미래EXPO 장려상** · 카메라·무게 기반 재활용품 수거 판정 AI 서버 | `Python` `FastAPI` `YOLO` `Vision LLM` `ONNX` `Docker` | [Detail](https://chunwol.github.io/projects/expo-ai/) |
 | **Timiroom (Align-it)** | 🏆 **스마트팩토리 입상 · ACK 2026 논문** · 지식 그래프 기반 요구사항 영향도 분석 | `Spring Boot` `PostgreSQL` `pgvector` `Neo4j` `Kafka` `K8s` | [Detail](https://chunwol.github.io/projects/timiroom/) |
 | **KnowledgeHub Starter** | Obsidian 기반 프로젝트·AI 작업 맥락 관리 한국어 스타터 & Windows 자동 세팅 | `Obsidian` `Python` `PowerShell` `Markdown` | [Repo](https://github.com/Chunwol/obsidian-knowledgehub-starter) · [Detail](https://chunwol.github.io/projects/knowledge-hub/) |
