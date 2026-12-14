@@ -12,7 +12,8 @@
 
 **보안 기본기 위에, 설계부터 배포·운영까지 직접 끝냅니다.**<br/>
 서버와 데이터, 배포 파이프라인을 직접 설계하고 끝까지 운영하는 개발자 **임석현(Chunwol)**입니다.<br/>
-웹 서비스와 RAG/AI 서버부터 Android·Flutter 앱과 현장 기기 연동까지, 실환경에서 검증한 코드로 문제를 해결합니다.
+웹 서비스와 RAG/AI 서버부터 Android·Flutter 앱과 현장 기기 연동까지, 실환경에서 검증한 코드로 문제를 해결합니다.<br/>
+전체 프로젝트와 기술 글은 [**포트폴리오 사이트 (chunwol.github.io)**](https://chunwol.github.io/)에서 확인하실 수 있습니다.
 
 <br/>
 
@@ -171,6 +172,10 @@
 </picture>
 
 <br/><br/>
+
+전체 프로젝트 24건과 상세 기술 글은 [**chunwol.github.io**](https://chunwol.github.io/)에서 바로 확인하실 수 있습니다.
+
+<br/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4f46e5,45:38bdf8,78:8b5cf6,100:f59e0b&height=110&section=footer" width="100%" alt="Footer Wave" />
 
