@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Wave Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4f46e5,45:38bdf8,78:8b5cf6,100:f59e0b&height=210&section=header&text=Seokhyeon%20Im&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Software%20%C2%B7%20Systems%20%C2%B7%20Infra%20Developer%20%7C%20Chunwol&descAlignY=60&descSize=16&animation=fadeIn" width="100%" alt="Seokhyeon Im Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4f46e5,100:03668e&height=210&section=header&text=Seokhyeon%20Im&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Software%20%C2%B7%20Systems%20%C2%B7%20Infra%20Developer%20%7C%20Chunwol&descAlignY=60&descSize=16&animation=fadeIn" width="100%" alt="Seokhyeon Im Banner" />
 
 <!-- Typing Subtitle -->
 <a href="https://chunwol.github.io/">
@@ -177,6 +177,6 @@
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4f46e5,45:38bdf8,78:8b5cf6,100:f59e0b&height=110&section=footer" width="100%" alt="Footer Wave" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4f46e5,100:38bdf8&height=110&section=footer" width="100%" alt="Footer Wave" />
 
 </div>
