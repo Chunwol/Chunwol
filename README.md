@@ -1,17 +1,17 @@
 <div align="center">
 
 <!-- Header Wave Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4f46e5,45:38bdf8,78:8b5cf6,100:f59e0b&height=210&section=header&text=Seokhyeon%20Im&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Backend%20%C2%B7%20Systems%20%C2%B7%20Infra%20Engineer%20%7C%20Chunwol&descAlignY=60&descSize=16&animation=fadeIn" width="100%" alt="Seokhyeon Im Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4f46e5,45:38bdf8,78:8b5cf6,100:f59e0b&height=210&section=header&text=Seokhyeon%20Im&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Software%20%C2%B7%20Systems%20%C2%B7%20Infra%20Developer%20%7C%20Chunwol&descAlignY=60&descSize=16&animation=fadeIn" width="100%" alt="Seokhyeon Im Banner" />
 
 <!-- Typing Subtitle -->
 <a href="https://chunwol.github.io/">
-  <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=600&size=20&duration=3200&pause=900&color=4F46E5&center=true&vCenter=true&width=700&lines=Backend+Developer+%7C+Spring+Boot+%C2%B7+TypeScript+%C2%B7+FastAPI;Design+%E2%86%92+Build+%E2%86%92+Deploy+%E2%86%92+Operate+End-to-End;From+Cloud+Infra+%26+RAG+to+Android+%C2%B7+Embedded+Devices;UMC+11th+Quokka+Branch+Lead+%26+Vice+President" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=600&size=20&duration=3200&pause=900&color=4F46E5&center=true&vCenter=true&width=700&lines=Developer+%7C+Spring+Boot+%C2%B7+TypeScript+%C2%B7+FastAPI;Design+%E2%86%92+Build+%E2%86%92+Deploy+%E2%86%92+Operate+End-to-End;From+Cloud+Infra+%26+RAG+to+Android+%C2%B7+Embedded+Devices;UMC+11th+Quokka+Branch+Lead+%26+Vice+President" alt="Typing SVG" />
 </a>
 
 <br/>
 
-**보안 기본기 위에 쌓은 백엔드, 설계부터 배포·운영까지 직접 끝냅니다.**<br/>
-서버와 데이터, 배포 파이프라인을 직접 설계하고 끝까지 운영하는 백엔드 개발자 **임석현(Chunwol)**입니다.<br/>
+**보안 기본기 위에, 설계부터 배포·운영까지 직접 끝냅니다.**<br/>
+서버와 데이터, 배포 파이프라인을 직접 설계하고 끝까지 운영하는 개발자 **임석현(Chunwol)**입니다.<br/>
 웹 서비스와 RAG/AI 서버부터 Android·Flutter 앱과 현장 기기 연동까지, 실환경에서 검증한 코드로 문제를 해결합니다.
 
 <br/>
